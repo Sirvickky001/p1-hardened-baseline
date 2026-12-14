@@ -1,0 +1,20 @@
+----
+type=PROCTITLE msg=audit(12/14/26 14:46:07.212:167) : proctitle=/sbin/auditctl -R /etc/audit/audit.rules 
+type=PATH msg=audit(12/14/26 14:46:07.212:167) : item=0 name=/etc/ssh/ inode=1323 dev=103:01 mode=dir,755 ouid=root ogid=root rdev=00:00 nametype=PARENT cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=CWD msg=audit(12/14/26 14:46:07.212:167) : cwd=/home/ubuntu 
+type=SOCKADDR msg=audit(12/14/26 14:46:07.212:167) : saddr={ saddr_fam=netlink nlnk-fam=16 nlnk-pid=0 } 
+type=SYSCALL msg=audit(12/14/26 14:46:07.212:167) : arch=x86_64 syscall=sendto success=yes exit=1080 a0=0x3 a1=0x7ffc696d9310 a2=0x438 a3=0x0 items=1 ppid=157261 pid=157275 auid=ubuntu uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=122 comm=auditctl exe=/usr/sbin/auditctl subj=unconfined key=(null) 
+type=CONFIG_CHANGE msg=audit(12/14/26 14:46:07.212:167) : auid=ubuntu ses=122 subj=unconfined op=add_rule key=sshd list=exit res=yes 
+----
+type=PROCTITLE msg=audit(12/14/26 14:46:07.212:168) : proctitle=/sbin/auditctl -R /etc/audit/audit.rules 
+type=PATH msg=audit(12/14/26 14:46:07.212:168) : item=0 name=/etc/ssh/sshd_config.d inode=1327 dev=103:01 mode=dir,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=CWD msg=audit(12/14/26 14:46:07.212:168) : cwd=/home/ubuntu 
+type=SOCKADDR msg=audit(12/14/26 14:46:07.212:168) : saddr={ saddr_fam=netlink nlnk-fam=16 nlnk-pid=0 } 
+type=SYSCALL msg=audit(12/14/26 14:46:07.212:168) : arch=x86_64 syscall=sendto success=yes exit=1084 a0=0x3 a1=0x7ffc696d9310 a2=0x43c a3=0x0 items=1 ppid=157261 pid=157275 auid=ubuntu uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=122 comm=auditctl exe=/usr/sbin/auditctl subj=unconfined key=(null) 
+type=CONFIG_CHANGE msg=audit(12/14/26 14:46:07.212:168) : auid=ubuntu ses=122 subj=unconfined op=add_rule key=sshd list=exit res=yes 
+----
+type=PROCTITLE msg=audit(12/14/26 14:47:39.810:183) : proctitle=touch /etc/ssh/sshd_config.d/test.conf 
+type=PATH msg=audit(12/14/26 14:47:39.810:183) : item=1 name=/etc/ssh/sshd_config.d/test.conf inode=2500 dev=103:01 mode=file,640 ouid=root ogid=root rdev=00:00 nametype=CREATE cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(12/14/26 14:47:39.810:183) : item=0 name=/etc/ssh/sshd_config.d/ inode=1327 dev=103:01 mode=dir,755 ouid=root ogid=root rdev=00:00 nametype=PARENT cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=CWD msg=audit(12/14/26 14:47:39.810:183) : cwd=/home/ubuntu/p1-hardened-baseline 
+type=SYSCALL msg=audit(12/14/26 14:47:39.810:183) : arch=x86_64 syscall=openat success=yes exit=3 a0=AT_FDCWD a1=0x7ffe8be11792 a2=O_WRONLY|O_CREAT|O_NOCTTY|O_NONBLOCK a3=0x1b6 items=2 ppid=157292 pid=157293 auid=ubuntu uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=122 comm=touch exe=/usr/bin/touch subj=unconfined key=sshd 

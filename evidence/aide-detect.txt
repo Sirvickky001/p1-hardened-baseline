@@ -1,0 +1,194 @@
+Entry /var/log/audit/audit.log in databases has different attributes: +md5+sha1+rmd160+tiger+crc32+haval+gost+crc32b+sha256+sha512+whirlpool
+Start timestamp: 2026-12-14 15:03:27 +0000 (AIDE 0.18.6)
+AIDE found differences between database and filesystem!!
+Ignored e2fs attributes: EINV
+
+Summary:
+  Total number of entries:	107644
+  Added entries:		1
+  Removed entries:		1
+  Changed entries:		7
+
+---------------------------------------------------
+Added entries:
+---------------------------------------------------
+
+f+++++++++++++++++: /home/ubuntu/p1-hardened-baseline/evidence/aide-detect.txt
+
+---------------------------------------------------
+Removed entries:
+---------------------------------------------------
+
+f-----------------: /run/systemd/journal/streams/10:262137
+
+---------------------------------------------------
+Changed entries:
+---------------------------------------------------
+
+f >.... mc..H.. . : /etc/hosts
+d =.... mc.. .. . : /home/ubuntu/p1-hardened-baseline/evidence
+f >b... mc..H.. . : /var/log/aide/aideinit.errors
+f >b... mc..H.. . : /var/log/aide/aideinit.log
+f >b... mc..+.. . : /var/log/audit/audit.log
+f >b... mc..H.. . : /var/log/sudo.log
+f >.... mc..H.. . : /var/log/sysstat/sa14
+
+---------------------------------------------------
+Detailed information about changes:
+---------------------------------------------------
+
+File: /etc/hosts
+ Size      : 221                              | 233
+ Mtime     : 2026-12-10 22:39:12 +0000        | 2026-12-14 15:00:43 +0000
+ Ctime     : 2026-12-11 10:14:56 +0000        | 2026-12-14 15:00:43 +0000
+ MD5       : FGNQjyjttNbVrjSbIOAECQ==         | Rh8jBAzsFpCFiBmm9h3C6A==
+ SHA1      : p3e+UcecYH7dYcjhLNm3dd3IpsY=     | GEoUGM+6pOyZjPPMTenXAIGCbL8=
+ SHA256    : qk6pIuTyoSd7WqyJj1rz3EovMBITw3KQ | fDMBm9HtY3zXj2HEghVyCJsN0/omkKxu
+             UG5q3XnYnBE=                     | Erqn3NTp2Gk=
+ SHA512    : 18rnM4Y3FN2PmLd0aZJatTxWU7ir6+Ca | E40/5IVE3NAEfaCSjCXh6Hl+ebTl1By4
+             DXAaZ7hMW/gKPK4RtHE6LvaI/fu0cM8X | YBKZ9FDstMaWTp41LHxzQgPdQNcdFAZ8
+             idptGOeZN7y/MnrN4armrA==         | qqk/rA0KZuRMM0+oZjYPdw==
+ RMD160    : BK61das4ng0zxojKXNNgWT3CbdQ=     | 2xMpanr60/Ab/HBVSNVj5ohs4AU=
+ TIGER     : 0jxvBhjFVPNcQmmeF+DzSmKPrVSBkqfu | 75q2p3sc6eFl5VU7voNQvMeppXfXSJHG
+ CRC32     : 1R2wUQ==                         | uItP7Q==
+ CRC32B    : 8kgghw==                         | mPRPog==
+ HAVAL     : udTixcfB3dxTXgNepbYvSz/RxyrU86Np | ayybxRT73T3XnFrnI8npmvYFdnOkpCrr
+             J7KbOle1H/I=                     | M/rl7YI/PY8=
+ WHIRLPOOL : 8eVuYHryNmx7gyPhZ2dgAKgFOCL9onMn | ENRevG5LXfVsI8cSggIG8o0qhWmk/vFr
+             IHxmS9stn804YyGJsFINlP2MTYxo2DhG | fyuFMaU9ado5oc9FwL7RLvxAn44BrI4I
+             2C3NxbUZ3nXKnHRqou+/0A==         | bZ5AqFstT8puUIEdTDUiEg==
+ GOST      : 4R9BCTRYuPMVCMwVmdkuufyWhpBVd//C | Cx71U/NlgEX1Gov8YLBGRJk+omm25/CM
+             bL6fgtx1m14=                     | eZXaJRhZJcM=
+
+Directory: /home/ubuntu/p1-hardened-baseline/evidence
+ Mtime     : 2026-12-14 14:49:28 +0000        | 2026-12-14 15:01:03 +0000
+ Ctime     : 2026-12-14 14:49:28 +0000        | 2026-12-14 15:01:03 +0000
+
+File: /var/log/aide/aideinit.errors
+ Size      : 0                                | 129
+ Bcount    : 0                                | 8
+ Mtime     : 2026-12-14 14:55:21 +0000        | 2026-12-14 14:59:06 +0000
+ Ctime     : 2026-12-14 14:55:21 +0000        | 2026-12-14 14:59:06 +0000
+ MD5       : 1B2M2Y8AsgTpgAmY7PhCfg==         | TqYPWiLn1PY6yPMFIor5yA==
+ SHA1      : 2jmj7l5rSw0yVb/vlWAYkK/YBwk=     | eghB4rqmVwYy2k0uaSBoh/giB8o=
+ SHA256    : 47DEQpj8HBSa+/TImW+5JCeuQeRkm5NM | yt146Nd3MczZRCHNpIc+Ppq2xybI0ke2
+             pJWZG3hSuFU=                     | jO0Kzch5sBs=
+ SHA512    : z4PhNX7vuL3xVChQ1m2AB9Yg5AULVxXc | arDrk/xGHSy5Oyo9KHYMASPYJzUOjjS4
+             g/SpIdNs6c5H0NE8XYXysP+DGNKHfuwv | 50tmOIszH9umQs9MQ3QsDDb4BCZRMGry
+             Y7kxvUdBeoGlODJ6+SfaPg==         | CQRXW+WDRrhNobxIJUbx3w==
+ RMD160    : nBGFpcXp/FRhKAiXfuj1SLIljTE=     | FW+Wepk7VxLZoGOlNss9UUBCAUY=
+ TIGER     : JPATDGOskzIWFm52sbuSX/Nz3i1JWE56 | YQ3bX3WydaCKJ+yK9psFCIm45xUowSKH
+ CRC32     : AAAAAA==                         | Vfq7HA==
+ CRC32B    : AAAAAA==                         | RZeqhg==
+ HAVAL     : T2k4Ux8LyJkfYtp7vW994/rURWK4xvTr | 988mMZv9FYkM7U2sk46T1R61XkYugZej
+             8UbVtORvfBc=                     | l3vVmiOM8Xc=
+ WHIRLPOOL : Gfph11UipGabROOcHS4XJsUwIyEw1Af4 | IXcOgqKoqux1SWgwFsqV/CF2rL0msN4H
+             mv7glkmX96c+g75piyiP68+I4+A8TwdX | b4XAr1w7fmCgdDlXP14EqPxSCJEwCzkH
+             6olk5Ztj2TcIsTjMQqZusw==         | ZzRHghSsScmRhDqBOGMpqQ==
+ GOST      : zoW5nMRnUv/+41yrmnsCeKu0wtIFXP9o | inPlOPVAbO7scSX7SZ1bdUt84zbbrIbF
+             WvSRLElJD40=                     | Qb/fL9BAEas=
+
+File: /var/log/aide/aideinit.log
+ Size      : 0                                | 1167
+ Bcount    : 0                                | 8
+ Mtime     : 2026-12-14 14:55:21 +0000        | 2026-12-14 14:59:14 +0000
+ Ctime     : 2026-12-14 14:55:21 +0000        | 2026-12-14 14:59:14 +0000
+ MD5       : 1B2M2Y8AsgTpgAmY7PhCfg==         | GvYSTfYB4WqJu54gwvMGMA==
+ SHA1      : 2jmj7l5rSw0yVb/vlWAYkK/YBwk=     | bQ/KmNOoZgu/Q9fOVSwL6VU+O2s=
+ SHA256    : 47DEQpj8HBSa+/TImW+5JCeuQeRkm5NM | dwsRZ7hvJdkGtn+sR9PtOvLdrXSYmpQC
+             pJWZG3hSuFU=                     | e0L8Gl+/jqM=
+ SHA512    : z4PhNX7vuL3xVChQ1m2AB9Yg5AULVxXc | 3HZU+9AE5vRGwOYuMxzg/N8jZ+mg3xWh
+             g/SpIdNs6c5H0NE8XYXysP+DGNKHfuwv | ksvI2sWezrdzRRq4VdBPli6ofaH4LkMu
+             Y7kxvUdBeoGlODJ6+SfaPg==         | IPCc2gZRGD3r+nKNuctXqg==
+ RMD160    : nBGFpcXp/FRhKAiXfuj1SLIljTE=     | QEUIslRZXXmIGWx0mj3Z2E+l7bA=
+ TIGER     : JPATDGOskzIWFm52sbuSX/Nz3i1JWE56 | 5tHP8rMXiLjaee8UNhayfHrM7WZXrQfq
+ CRC32     : AAAAAA==                         | kzJdcQ==
+ CRC32B    : AAAAAA==                         | TigaUA==
+ HAVAL     : T2k4Ux8LyJkfYtp7vW994/rURWK4xvTr | LdHjJuLFZPIaBptwWU/h45l0Z+Y1ecWG
+             8UbVtORvfBc=                     | ZJfl1QabVnk=
+ WHIRLPOOL : Gfph11UipGabROOcHS4XJsUwIyEw1Af4 | swIs6NMbkDIxaRVxXXTWPmVIlQI8q8m6
+             mv7glkmX96c+g75piyiP68+I4+A8TwdX | tz2AB9IKCcPXVtImirhpZJQ3bwD0PPZ+
+             6olk5Ztj2TcIsTjMQqZusw==         | BhbAXgGo8tkhmorTGwJOzw==
+ GOST      : zoW5nMRnUv/+41yrmnsCeKu0wtIFXP9o | BxgILfkgoMzEmommtrZWpdBtiXUsX672
+             WvSRLElJD40=                     | cSk3rD47+Wk=
+
+File: /var/log/audit/audit.log
+ Size      : 71595                            | 83504
+ Bcount    : 152                              | 176
+ Mtime     : 2026-12-14 14:55:21 +0000        | 2026-12-14 15:05:01 +0000
+ Ctime     : 2026-12-14 14:55:21 +0000        | 2026-12-14 15:05:01 +0000
+
+File: /var/log/sudo.log
+ Size      : 8023                             | 8732
+ Bcount    : 16                               | 24
+ Mtime     : 2026-12-14 14:55:21 +0000        | 2026-12-14 15:03:27 +0000
+ Ctime     : 2026-12-14 14:55:21 +0000        | 2026-12-14 15:03:27 +0000
+ MD5       : dfm7h9Gb0YEYhJQItcj73A==         | Xx3cQL8uRVloAopf+f/iJA==
+ SHA1      : T4nVP2v8eQeUxdfRwy+qjQ1QcYQ=     | g7AR+Yqm1fsU1NyO5sf2BSvsI0Y=
+ SHA256    : DkvlJPj05jvVluTQ6MVJsBmoWxiUscZJ | qkpD7bnNd1IizRfFPXRaJ/RIg3QvVVLO
+             4WIQtkgynQg=                     | EoZuIJ9BBVU=
+ SHA512    : 5IuINvH1kewtajkg43xaa+D+whUuEgo8 | VRT80URqLLJQYB/6lrwu8yBTllJFtKJ4
+             aw6kZlSfcvntd7zSoIlnk27hV0SKYhZC | J+JIIOUO3OHx72BA5cwWCDwJMdraeYHz
+             LOM6HGqrx4UJuO+IMCYjog==         | saI3x+KEjxTxTdSYOB/sVQ==
+ RMD160    : tUnKvdGZh1nBNnCvSQB/c4WV8r8=     | yqBJxFxo3+/XjbWmTnCkIb/aoi0=
+ TIGER     : v7gyb80kCZ7RZ+JAwqRS+E4Wi6h00HRw | 3kX6PFgZCXi5nIRK5DKVFNaP56gIZW1/
+ CRC32     : nxErZw==                         | OxXfLA==
+ CRC32B    : vI6kXg==                         | +e1GQg==
+ HAVAL     : uB8l/DwWKYFevXieLl7YQU5W3NQcK4SF | i5lO6e3weNsWdknWGfwvJe5M3uycOA2X
+             Q1UMEUkipiU=                     | fRQvH04w6mU=
+ WHIRLPOOL : gl1yKzAJ+TiXt8NXFHWujq2u0Oe/BL3a | WEQhzdOW2tCVFXIxaeEY0VR8bBNguhmS
+             f/Y05AKE45bedrEzHSCzooUKEcChZxM2 | nHnZKCSQg3O7HieKX3q0s+yM3wZTvDyv
+             J9vBQE8y4JOnhNa1TE/d9w==         | 5XfNPUaPKS95OZu59HNYvg==
+ GOST      : OsZMfoy4qy3P4srD0Tfoqs2+MbhdfHjW | 5HH1ERe2JAIKXbJnY//jc/QsL3aoPPxy
+             o7vVeWNm9W8=                     | ECJ/mK9uFzs=
+
+File: /var/log/sysstat/sa14
+ Size      : 160252                           | 162020
+ Mtime     : 2026-12-14 14:50:01 +0000        | 2026-12-14 15:00:08 +0000
+ Ctime     : 2026-12-14 14:50:01 +0000        | 2026-12-14 15:00:08 +0000
+ MD5       : Z3VbWQLI2Y4t70RON3xN3A==         | ZEOjl+6bjdPRmg8ZhQjSng==
+ SHA1      : 3pHN+WoXnsvPLuJ/fpO+7S57MS8=     | 6ezBv5nreG8GfZ/uSpumc+R7m90=
+ SHA256    : tXTdUmA2wPyi205nS2QdfJr7F+XaRMPk | ABPkcl9T0pD7IzJEP7Q+gLh0o6E4+z+X
+             AckF4R7TX5c=                     | AyiJoL665OM=
+ SHA512    : 2AVmE4cXbL/2RlTTHiCxvGz6BvC1mxpR | DnJclpbEzHIhuw6mFYdf6fNUj7TpMVfP
+             DfYbJp/bKmL+MHMID9BfouyYuYNX/DjA | E+9Ps4mVUAhvPhqZQnxXemyttO1+KvUE
+             Q2utkCWy2UfbBDBHwUd70Q==         | mp6tvEDrUxQfHzkN3FC8eQ==
+ RMD160    : lY2My/Tr+VkH81iR4F58JKoaf3k=     | n6j1XglmOtW1a6pi3z8lr0LYWVQ=
+ TIGER     : Ksh4WnsM2KNHK2OkuuJRls8C/mymeE95 | /rGwXgcuvP/VXZ59AZ7VEr8HgvA70MTb
+ CRC32     : cZ4lOg==                         | thcgvQ==
+ CRC32B    : sTpSuw==                         | nbzQew==
+ HAVAL     : iJJer1bF9MJ5+cEZMhuHPB6VD8fy9STc | 38g16ylVz54GMQrzzWIBt2+/mbgy1VXX
+             TfKx/9Jc+DM=                     | nwrjmQ+HKBQ=
+ WHIRLPOOL : 7ECOkdRlhbP/+4NIzg893xhuOV965VOw | vTI7aXF5xxt48UenSbbKOaO6HDbcctMZ
+             TIDQyQGC9Ks0X/iEZ1EXmhersGq4o9tF | viZ2HLU91825v2yhtlc459+GdlYdEJpP
+             RCNgoKa+85cgmPS/JhEnZw==         | rr6u6pPcCKXjvDA6OMS6NQ==
+ GOST      : IJhriJ0pXKrpmjiHtYsMUleD0KzAWRhc | SHMqvfIWhrUBKj3szgD027UbCHyvH5Mo
+             Kj1cXWtXuz8=                     | LymoOHLRaak=
+
+
+---------------------------------------------------
+The attributes of the (uncompressed) database(s):
+---------------------------------------------------
+
+/var/lib/aide/aide.db
+ MD5       : sumIMBjwkr/00PalnCTcxg==
+ SHA1      : t0spogTfLlg1BQluKMTxcPRKts4=
+ SHA256    : gMuHiJ3DJSyXvw/EIzGDgZ/GfbmNacaW
+             yzNmYfjGKDI=
+ SHA512    : iJUV3zCB7FFbwk9+kmKO3TPCKBzfGb+e
+             q5SdEDk5Joa+6HaleFAbRlbqBMkObcZ2
+             POXSA1Pi5VRtKhjMTRTgWg==
+ RMD160    : ngdRG41UwUMbSJEePx8e+yVI5PM=
+ TIGER     : RKuNcyckfo72bK/I3IHZ/AkxCTHLfGxG
+ CRC32     : BcJVCA==
+ CRC32B    : CueskA==
+ HAVAL     : G0pYfJrou114lafq5RM4hrdnzG7wcuM8
+             /YOGYZ0w6EQ=
+ WHIRLPOOL : 28iKZfS3+PVhpb5UxxL503vEzjA2LsQZ
+             fF0/+z0bBXIcAuKZmWxay0LsnsPUVB9w
+             C/QJoNXQIWPiDw9B/3+UjA==
+ GOST      : Ye9f23r0h7n98Xi8iY8rPqqZqqmqPCtD
+             usBqq1x9/hg=
+
+
+End timestamp: 2026-12-14 15:09:54 +0000 (run time: 6m 27s)
