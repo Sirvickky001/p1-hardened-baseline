@@ -1,0 +1,21 @@
+[2026-12-14T17:18:42+00:00] hardening started
+[2026-12-14T17:18:42+00:00] installing packages
+Hit:1 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble InRelease
+Hit:2 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-updates InRelease
+Hit:3 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-backports InRelease
+Hit:4 http://security.ubuntu.com/ubuntu noble-security InRelease
+Reading package lists...
+Reading package lists...
+Building dependency tree...
+Reading state information...
+auditd is already the newest version (1:3.1.2-2.1ubuntu0.1).
+audispd-plugins is already the newest version (1:3.1.2-2.1ubuntu0.1).
+aide is already the newest version (0.18.6-2ubuntu0.1).
+aide-common is already the newest version (0.18.6-2ubuntu0.1).
+ufw is already the newest version (0.36.2-6).
+libpam-pwquality is already the newest version (1.4.5-3build1).
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+[2026-12-14T17:18:45+00:00] hardening accounts and passwords
+/etc/sudoers.d/90-hardening: parsed OK
+[2026-12-14T17:18:45+00:00] hardening SSH
+[2026-12-14T17:18:45+00:00] ERROR: sshd config invalid, rolling back
