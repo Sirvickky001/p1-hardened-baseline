@@ -1,0 +1,7 @@
+logingracetime 120
+maxauthtries 6
+permitrootlogin without-password
+passwordauthentication no
+x11forwarding yes
+allowtcpforwarding yes
+loglevel INFO

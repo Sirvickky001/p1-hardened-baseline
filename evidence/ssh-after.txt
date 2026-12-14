@@ -1,0 +1,7 @@
+logingracetime 30
+maxauthtries 3
+permitrootlogin no
+passwordauthentication no
+x11forwarding no
+allowtcpforwarding yes
+loglevel VERBOSE

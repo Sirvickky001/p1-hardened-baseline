@@ -1,0 +1,8 @@
+Test 1: key login as ubuntu (expected: success)
+output: ububtu
+
+Test 2: login as root (expected: refused)
+output: Permission denied (publickey).
+
+Test 3: password-only attempt (expected: refused)
+output: Permission denied (publickey).
