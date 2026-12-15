@@ -1,0 +1,4 @@
+Fresh Ubuntu 24.04 EC2 instance, harden.sh run from a clean state
+hardening_index=75
+warnings: 0
+suggestions: 38

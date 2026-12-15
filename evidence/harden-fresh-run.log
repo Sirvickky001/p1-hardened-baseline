@@ -1,0 +1,11 @@
+[2026-12-15T02:12:28+00:00] hardening started
+[2026-12-15T02:12:28+00:00] installing packages
+[2026-12-15T02:13:23+00:00] hardening accounts and passwords
+[2026-12-15T02:13:23+00:00] hardening SSH
+[2026-12-15T02:13:23+00:00] SSH hardened and reloaded
+[2026-12-15T02:13:23+00:00] configuring firewall
+[2026-12-15T02:13:24+00:00] applying kernel hardening
+[2026-12-15T02:13:24+00:00] configuring auditd
+[2026-12-15T02:13:24+00:00] setting up AIDE
+[2026-12-15T02:17:49+00:00] AIDE baseline created
+[2026-12-15T02:17:49+00:00] hardening finished
