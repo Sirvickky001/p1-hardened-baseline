@@ -1,0 +1,5 @@
+evidence/lynis-before.dat: hardening_index=64
+evidence/lynis-phase1.dat: hardening_index=66
+evidence/lynis-phase2.dat: hardening_index=70
+evidence/lynis-phase3.dat: hardening_index=73
+evidence/lynis-phase4.dat: hardening_index=75
